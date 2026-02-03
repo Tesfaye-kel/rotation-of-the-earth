@@ -1,0 +1,9 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #000428, #004e92);
+}
+
+canvas {
+    display: block;
+}
